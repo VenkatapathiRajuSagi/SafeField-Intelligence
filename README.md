@@ -49,5 +49,3 @@ npm run dev
 Navigate to `http://localhost:3000` to view the live dashboard.
 
 ---
-
-*Developed by Sasaank Dake & Team*
